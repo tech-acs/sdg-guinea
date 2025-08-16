@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1991,A,0,Based on data from EHCVM. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,324,B50,PT,2025-08-11T00:00:00,2018,26.2
+1994,A,0,Based on data from EHCVM. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,324,B50,PT,2025-08-11T00:00:00,2018,17.2
+2002,A,0,Based on data from EHCVM. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,324,B50,PT,2025-08-11T00:00:00,2018,15.1
+2007,A,0,Based on data from EHCVM. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,324,B50,PT,2025-08-11T00:00:00,2018,13.6
+2012,A,0,Based on data from EHCVM. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,324,B50,PT,2025-08-11T00:00:00,2018,11.0
+2018,A,0,Based on data from EHCVM. Estimated from unit-record consumption data. PPP is partially imputed.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,324,B50,PT,2025-08-11T00:00:00,2018,9.7

@@ -1,0 +1,80 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,OCCUPATION,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2015,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2017,,0.12766
+2016,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2017,,0.12766
+2017,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,F,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2017,,0.13333
+2015,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,F,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2017,,0.21277
+2016,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,F,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2017,,0.21277
+2017,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,F,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2017,,0.32
+2015,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2017,,1.87234
+2016,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2017,,1.87234
+2017,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,M,None,ISCO08_2612,None,RO,2025-03-24T00:00:00,2017,,1.86667
+2015,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,M,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2017,,1.78723
+2016,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,M,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2017,,1.78723
+2017,A,0,Division des Ressources Humaines du Ministère de la justice / Chambre Nationale des Huissiers de Justice / Barreau de l'Ordre des Avocats / Chambre Nationale des Notaires de Guinée,SG_DMK_JDC,324,M,None,ISCO08_2619R,None,RO,2025-03-24T00:00:00,2017,,1.68
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_U,_U,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2025,"Unicameral: (Transitional National Council), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_U,_U,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2025,"Unicameral: (Transitional National Council), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_U,_U,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2025,"Unicameral: (Transitional National Council), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_U,_U,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2025,"Unicameral: (Transitional National Council), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_U,_U,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2025,"Unicameral: (Transitional National Council), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_U,_U,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2025,"Unicameral: (Transitional National Council), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_U,_U,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2025,"Unicameral: (Transitional National Council), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_U,_U,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2025,"Unicameral: (Transitional National Council), No Data on Age or Gender of the chairperson, Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_X,_X,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (Transitional National Council), No Committee, Data valid as of 1 Jan of given year",0.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_X,_X,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (Transitional National Council), No Committee, Data valid as of 1 Jan of given year",0.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_X,_X,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (Transitional National Council), No Committee, Data valid as of 1 Jan of given year",0.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,_X,_X,None,PC_GEN_EQU,NUMBER,2025-07-10T00:00:00,2024,"Unicameral: (Transitional National Council), No Committee, Data valid as of 1 Jan of given year",0.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,F,Y_GE46,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,F,Y_GE46,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,F,Y_GE46,None,PC_DEFENCE,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,M,Y_GE46,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,M,Y_GE46,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,M,Y_GE46,None,PC_FINANCE,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,M,Y_GE46,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,M,Y_GE46,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,M,Y_GE46,None,PC_HUM_RIGH,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,M,Y0T45,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,M,Y0T45,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLCC_LC,324,M,Y0T45,None,PC_FOR_AFF,NUMBER,2025-07-10T00:00:00,2023,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,324,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Unicameral: - (Transitional National Council), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.31081
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,324,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Unicameral: - (Transitional National Council), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",1.31232
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,324,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Unicameral: - (Transitional National Council), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.57096
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,324,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Unicameral: - (Transitional National Council), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.57096
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLMP_LC,324,None,None,None,None,RO,2025-07-10T00:00:00,2025,"Unicameral: - (Transitional National Council), Data valid as of 1 Jan of given year;  2023 population figures (revised as of July 2024), UN World Population Prospects to calculate ratios; The ratio can be interpreted as follows:  
+-	0 means no representation at all of women in parliament 
+-	1 means perfectly proportional representation of women  in parliament 
+-	<1 means under-representation of women in parliament 
+-	>1 means over-representation of women in parliament",0.572882
+2021,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,324,M,Y_GE46,None,None,NUMBER,2025-05-13T00:00:00,2021,"Unicameral: (National Assembly), Data valid as of 1 Jan of given year",1.0
+2022,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,324,M,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2023,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,324,M,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2024,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,324,M,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLSP_LC,324,M,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Unicameral: (Transitional National Council), Data valid as of 1 Jan of given year",1.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYN_LC,324,None,Y0T45,None,None,NUMBER,2025-05-13T00:00:00,2025,"Unicameral: - (Transitional National Council), Data valid as of 1 Jan of given year, based on available age data collected after each election",29.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYP_LC,324,None,Y0T45,None,None,PT,2025-05-13T00:00:00,2025,"Unicameral: - (Transitional National Council), Data valid as of 1 Jan of given year, based on available age data collected after each election",46.0
+2025,A,0,"Inter-Parliamentary Union (IPU), Parline Database",SG_DMK_PARLYR_LC,324,None,Y0T45,None,None,RO,2025-05-13T00:00:00,2025,"Unicameral: - (Transitional National Council), Data valid as of 1 Jan of given year; 2023 population figures (revised as of July 2024) used from the United Nations Population Division - World Population Prospects database to calculate ratios; Ratios can be interpreted as follows:  
+-	0 means no representation at all of ‘youth’ (45 years and below) in parliament 
+-	1 means perfectly proportional representation of ‘youth’ (45 years and below) in parliament 
+-	<1 means under-representation of ‘youth’ (45 years and below) in parliament 
+-	>1 means over-representation of ‘youth’ (45 years and below) in parliament",0.61186
+2019,A,0,Direction de la Fonction Publique,SG_DMK_PSRVC,324,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2021,,0.60784
+2020,A,0,Direction de la Fonction Publique,SG_DMK_PSRVC,324,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2021,,0.62875
+2021,A,0,Direction de la Fonction Publique,SG_DMK_PSRVC,324,F,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2021,,0.62305
+2019,A,0,Direction de la Fonction Publique,SG_DMK_PSRVC,324,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2021,,1.39216
+2020,A,0,Direction de la Fonction Publique,SG_DMK_PSRVC,324,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2021,,1.37125
+2021,A,0,Direction de la Fonction Publique,SG_DMK_PSRVC,324,M,None,AGG_PSP,None,RO,2025-03-24T00:00:00,2021,,1.37695

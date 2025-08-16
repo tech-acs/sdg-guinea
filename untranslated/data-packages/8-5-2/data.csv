@@ -1,0 +1,19 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2002,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,None,Y_GE15,PT,2025-03-15T00:00:00,2019,4.55
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,None,Y_GE15,PT,2025-03-15T00:00:00,2019,5.02
+2002,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,None,Y_GE25,PT,2025-03-15T00:00:00,2019,4.21
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,None,Y_GE25,PT,2025-03-15T00:00:00,2019,4.67
+2002,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,None,Y15T24,PT,2025-03-15T00:00:00,2019,5.67
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,None,Y15T24,PT,2025-03-15T00:00:00,2019,7.14
+2002,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,F,Y_GE15,PT,2025-03-15T00:00:00,2019,3.55
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,F,Y_GE15,PT,2025-03-15T00:00:00,2019,5.06
+2002,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,F,Y_GE25,PT,2025-03-15T00:00:00,2019,3.14
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,F,Y_GE25,PT,2025-03-15T00:00:00,2019,4.43
+2002,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,F,Y15T24,PT,2025-03-15T00:00:00,2019,4.75
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,F,Y15T24,PT,2025-03-15T00:00:00,2019,7.93
+2002,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,M,Y_GE15,PT,2025-03-15T00:00:00,2019,5.71
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,M,Y_GE15,PT,2025-03-15T00:00:00,2019,4.98
+2002,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,M,Y_GE25,PT,2025-03-15T00:00:00,2019,5.38
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,M,Y_GE25,PT,2025-03-15T00:00:00,2019,4.85
+2002,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,M,Y15T24,PT,2025-03-15T00:00:00,2019,6.94
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Survey on Employment and the Informal Sector,SL_TLF_UEM,324,M,Y15T24,PT,2025-03-15T00:00:00,2019,6.07
